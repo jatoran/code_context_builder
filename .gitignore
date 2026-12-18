@@ -61,3 +61,6 @@ coverage
 
 # VS Code workspace files (personal preference)
 *.code-workspace
+
+# Moved-aside files, kept out of the repository
+.trash/
